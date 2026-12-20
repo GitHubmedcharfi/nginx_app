@@ -1,0 +1,182 @@
+{
+  "assida-zgougou": {
+    "categories": [
+      6
+    ]
+  },
+  "baklawa-tunisienne": {
+    "categories": [
+      6
+    ]
+  },
+  "bambalouni": {
+    "categories": [
+      6,
+      2
+    ],
+    "region": 0
+  },
+  "bezin-kalia": {
+    "categories": [
+      1
+    ],
+    "aliases": "bazin"
+  },
+  "brik": {
+    "categories": [
+      4,
+      2
+    ]
+  },
+  "chapati-mahdia": {
+    "categories": [
+      2
+    ],
+    "region": 1
+  },
+  "chorbette-frik": {
+    "categories": [
+      3
+    ],
+    "aliases": "chorbette frik"
+  },
+  "charmoula-poisson-sale": {
+    "categories": [
+      5,
+      1
+    ],
+    "region": 2
+  },
+  "couscous": {
+    "categories": [
+      1
+    ]
+  },
+  "hlalem": {
+    "categories": [
+      3
+    ],
+    "aliases": "hallem"
+  },
+  "harissa-traditionnelle": {
+    "categories": [
+      8
+    ]
+  },
+  "kaak-warka": {
+    "categories": [
+      6
+    ]
+  },
+  "kafteji": {
+    "categories": [
+      2,
+      1
+    ],
+    "aliases": "kafetji"
+  },
+  "kamounia": {
+    "categories": [
+      1
+    ]
+  },
+  "kaskrout-tounsi": {
+    "categories": [
+      2
+    ],
+    "aliases": "kaskrout tounsi"
+  },
+  "lablabi": {
+    "categories": [
+      3,
+      2
+    ],
+    "aliases": "lablebi"
+  },
+  "makloub-tunisien": {
+    "categories": [
+      2
+    ]
+  },
+  "makrouna-salsa-tunisienne": {
+    "categories": [
+      1
+    ],
+    "aliases": "makrouna salsa"
+  },
+  "marqa-batata": {
+    "categories": [
+      1
+    ],
+    "aliases": "marqa batata"
+  },
+  "mlewi-tunisien": {
+    "categories": [
+      2
+    ]
+  },
+  "mloukhia-tunisienne": {
+    "categories": [
+      1
+    ]
+  },
+  "mosli-tunisien": {
+    "categories": [
+      1
+    ]
+  },
+  "mtabga": {
+    "categories": [
+      2
+    ]
+  },
+  "nwasser": {
+    "categories": [
+      1
+    ]
+  },
+  "ojja": {
+    "categories": [
+      1
+    ],
+    "aliases": "oja shakshuka"
+  },
+  "omek-houria": {
+    "categories": [
+      4
+    ]
+  },
+  "rouz-jerbi": {
+    "categories": [
+      1
+    ],
+    "aliases": "rouz jerbi",
+    "region": 3
+  },
+  "salade-tunisienne": {
+    "categories": [
+      4
+    ]
+  },
+  "slatet-blankit": {
+    "categories": [
+      4
+    ]
+  },
+  "tajine-tunisien": {
+    "categories": [
+      1,
+      4
+    ]
+  },
+  "the-tunisien-aux-pignons": {
+    "categories": [
+      7
+    ]
+  },
+  "zlabia-tunisienne": {
+    "categories": [
+      6
+    ]
+  }
+}

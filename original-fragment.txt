@@ -1,0 +1,37 @@
+      "ar": "الطاجين التونسي"
+    },
+    "description": {
+      "en": "Beaten eggs bind potatoes, parsley, cheese and often chicken or tuna in this oven-baked dish. Once the top turns golden, the tajine rests briefly so it cuts neatly into squares.",
+      "fr": "Des œufs battus lient pommes de terre, persil, fromage et, souvent, poulet ou thon dans ce plat cuit au four. Une fois le dessus doré, on laisse reposer le tajine pour le découper en carrés réguliers.",
+      "ar": "يجمع البيض المخفوق قطع البطاطا والمعدنوس والجبن، وغالبًا الدجاج أو التنّ، في طاجين يُخبز في الفرن. وبعد أن يحمرّ وجهه يُترك قليلًا حتى يتماسك ويسهل تقطيعه إلى مربّعات."
+    }
+  },
+  {
+    "id": "the-tunisien-aux-pignons",
+    "image": "images/Thé Tunisien aux Pignons.jpg",
+    "name": {
+      "en": "Tunisian Pine Nut Tea",
+      "fr": "Thé tunisien aux pignons",
+      "ar": "الشاي التونسي بالبندق"
+    },
+    "description": {
+      "en": "Pale pine nuts float on the surface of a small glass of sweet green tea, often scented with mint. They soften slightly in the hot tea and give the last sip a gentle crunch.",
+      "fr": "Des pignons de pin flottent à la surface d’un petit verre de thé vert sucré, souvent parfumé à la menthe. Ils s’attendrissent légèrement dans le thé chaud et gardent un peu de croquant pour la dernière gorgée.",
+      "ar": "تطفو حبّات الصنوبر، التي تُسمّى في تونس البندق، على سطح كأس صغيرة من الشاي الأخضر المحلّى والمعطّر غالبًا بالنعناع. وتلين الحبّات قليلًا في الشاي الساخن وتحتفظ بقرمشة خفيفة حتى الرشفة الأخيرة."
+    }
+  },
+  {
+    "id": "zlabia-tunisienne",
+    "image": "images/Zlabia Tunisienne.jpg",
+    "name": {
+      "en": "Tunisian Zlabia",
+      "fr": "Zlabia tunisienne",
+      "ar": "الزلابية التونسية"
+    },
+    "description": {
+      "en": "A thin stream of batter traces lacy loops in hot oil. Dipped in syrup after frying, these crisp, glossy spirals are a familiar sight in Tunisian pastry shops during Ramadan.",
+      "fr": "Un mince filet de pâte dessine des boucles de dentelle dans l’huile chaude. Plongées dans le sirop après la friture, ces spirales brillantes et croquantes garnissent les vitrines tunisiennes pendant le ramadan.",
+      "ar": "ينساب العجين في خيط رفيع يرسم حلقات متشابكة في الزيت الساخن. وتُغمس الزلابية بعد القلي في الشحور، فتلمع حلقاتها المقرمشة في واجهات محلات الحلويات التونسية في رمضان."
+    }
+  }
+]

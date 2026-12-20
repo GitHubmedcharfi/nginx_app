@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!nginx.conf
+!food.json
+!images/
+!images/**
+!public/
+!public/**
+public/images/
+public/food.json

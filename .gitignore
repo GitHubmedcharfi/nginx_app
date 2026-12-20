@@ -1,1 +1,8 @@
 node_modules/
+awesome-design-md/
+test-results/
+playwright-report/
+public/food.json
+public/images/
+.lighthouse*/
+*.log

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Taste of Tunisia | Explore Tunisian Cuisine</title>
+    <meta
+      name="description"
+      content="A culinary journey through Tunisia’s traditions, flavors and Mediterranean heritage."
+    />
+    <meta property="og:title" content="Taste of Tunisia" />
+    <meta
+      property="og:description"
+      content="Discover the dishes and culinary traditions of Tunisia."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="preload" href="optimized/bambalouni.webp" as="image" />
+    <link
+      rel="preload"
+      href="fonts/body.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/display.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="modulepreload" href="js/main.js?v=2" />
+    <link rel="modulepreload" href="js/language.js?v=2" />
+    <link rel="modulepreload" href="js/data.js?v=2" />
+    <link rel="modulepreload" href="js/icons.js?v=2" />
+    <link rel="modulepreload" href="js/motion.js?v=2" />
+    <link rel="preload" href="food.json" as="fetch" crossorigin />
+    <link rel="preload" href="locales/en.json" as="fetch" crossorigin />
+    <link rel="stylesheet" href="css/site.css?v=2" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Taste of Tunisia",
+        "alternateName": ["Saveurs de Tunisie", "مذاق تونس"],
+        "inLanguage": ["en", "fr", "ar"]
+      }
+    </script>
+    <script defer src="vendor/gsap.min.js"></script>
+    <script defer src="vendor/ScrollTrigger.min.js"></script>
+    <script type="module" src="js/main.js?v=2"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main" data-t="skip">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home"></a>
+        <nav id="menu"></nav>
+        <div class="tools">
+          <details class="lang"></details>
+          <button
+            id="toggle"
+            aria-controls="menu"
+            aria-expanded="false"
+            data-label="menu"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section id="home">
+        <div class="wrap hero">
+          <div class="lead">
+            <div class="eyebrow" data-t="kicker">
+              A taste of the Mediterranean
+            </div>
+            <h1>
+              <span data-t="line">Discover the</span>
+              <span data-t="soul">Soul of</span>
+              <em data-t="place">Tunisia</em>
+            </h1>
+            <p data-t="intro">
+              A culinary journey through Tunisia’s traditions, flavors and
+              Mediterranean heritage.
+            </p>
+            <div class="actions">
+              <a class="primary" href="#explore"
+                ><span data-t="go">Explore the dishes</span
+                ><i data-icon="arrow"></i></a
+              ><a class="link" href="#culture" data-t="read"
+                >Discover our culture</a
+              >
+            </div>
+          </div>
+          <div class="arch">
+            <svg
+              class="outline"
+              aria-hidden="true"
+              viewBox="0 0 100 112"
+              preserveAspectRatio="none"
+            >
+              <path
+                fill="none"
+                stroke="currentColor"
+                vector-effect="non-scaling-stroke"
+                d="M0 111V50a50 50 0 0 1 100 0v61q0 1-1 1H1q-1 0-1-1"
+              />
+            </svg>
+            <div class="window" id="slide">
+              <a href="#dish/bambalouni"
+                ><img
+                  src="optimized/bambalouni.webp"
+                  width="496"
+                  height="618"
+                  fetchpriority="high"
+                  alt="Bambalouni"
+              /></a>
+            </div>
+            <div class="photoNav"></div>
+          </div>
+          <a class="scroll" href="#signature"
+            ><i data-icon="down"></i><span data-t="scroll"></span
+          ></a>
+        </div>
+      </section>
+      <section id="signature" class="band">
+        <div class="wrap">
+          <div class="heading">
+            <div>
+              <div class="eyebrow" data-t="table"></div>
+              <h2 data-t="signature"></h2>
+            </div>
+            <div class="pager"></div>
+          </div>
+          <div id="feature"></div>
+        </div>
+      </section>
+      <section id="explore" class="wrap band">
+        <div class="heading">
+          <div>
+            <div class="eyebrow" data-t="catalog"></div>
+            <h2 data-t="explore"></h2>
+          </div>
+          <label class="search"
+            ><i data-icon="search"></i><input type="search" data-label="search"
+          /></label>
+        </div>
+        <div id="filters"></div>
+        <div class="between">
+          <output></output
+          ><button class="link" data-t="clear" id="clear"></button>
+        </div>
+        <div id="gallery" class="grid"></div>
+      </section>
+      <section class="band" id="regions">
+        <div class="wrap regionLayout">
+          <div id="map"></div>
+          <div>
+            <div class="eyebrow" data-t="coast"></div>
+            <h2 data-t="map"></h2>
+            <div id="towns"></div>
+            <div id="region" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+      <section id="culture" class="wrap band">
+        <div class="eyebrow" data-t="story"></div>
+        <h2 data-t="culture"></h2>
+        <div class="stories"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div>
+          <a class="brand" href="#home"></a>
+          <p data-t="footer"></p>
+        </div>
+        <nav></nav>
+        <details class="lang"></details>
+        <a href="#home"><span data-t="top"></span> ↑</a>
+      </div>
+      <small></small>
+    </footer>
+    <dialog aria-labelledby="dishTitle">
+      <div class="modalTools">
+        <details class="lang"></details>
+        <button class="circle" id="close" data-label="close" autofocus></button>
+      </div>
+      <div id="detail"></div>
+    </dialog>
+    <div id="loading" role="status" hidden></div>
+    <noscript>Please enable JavaScript to explore the collection.</noscript>
+  </body>
+</html>
