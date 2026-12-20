@@ -1,0 +1,131 @@
+name: Deploy Taste of Tunisia to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+
+  # ----------------------------------------
+  # JOB 1 - BUILD AND TEST
+  # ----------------------------------------
+
+  build:
+    name: Build and Test Website
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate food catalog
+        run: npm run validate
+
+      - name: Build static website
+        run: npm run build
+
+      - name: Verify generated files
+        run: |
+          test -f public/index.html
+          test -f public/food.json
+          test -f public/sizes.json
+          test -d public/images
+          test -d public/optimized
+          test -d public/fonts
+          test -d public/vendor
+
+          echo "Static website successfully generated"
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run GitHub Pages compatibility tests
+        run: |
+          mkdir -p .preview
+
+          ln -s "$PWD/public" .preview/nginx_app
+
+          python3 -m http.server 8094 \
+            --bind 127.0.0.1 \
+            --directory .preview &
+
+          trap 'kill $!' EXIT
+
+          curl -fsS \
+            --retry 5 \
+            --retry-connrefused \
+            http://127.0.0.1:8094/nginx_app/ \
+            -o /dev/null
+
+          node scripts/check-pages.js
+
+      - name: Display website size
+        run: |
+          du -sh public/
+          du -sh public/images/
+          du -sh public/optimized/
+
+      - name: Upload GitHub Pages artifact
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  # ----------------------------------------
+  # JOB 2 - DEPLOY
+  # ----------------------------------------
+
+  deploy:
+    name: Deploy to GitHub Pages
+
+    needs: build
+
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+
+    runs-on: ubuntu-latest
+
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+
+    steps:
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Display deployment URL
+        run: |
+          echo "Deployment successful"
+          echo "${{ steps.deployment.outputs.page_url }}"
