@@ -1,6 +1,13 @@
 **
 !Dockerfile
 !nginx.conf
+!package.json
+!package-lock.json
+!scripts/
+scripts/**
+!scripts/build.js
+!scripts/validate.js
+!scripts/images.json
 !food.json
 !images/
 !images/**
@@ -8,3 +15,7 @@
 !public/**
 public/images/
 public/food.json
+public/fonts/
+public/vendor/
+public/optimized/
+public/sizes.json
