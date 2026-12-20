@@ -25,6 +25,13 @@ node_modules/
 # Logs and Markdown files at any depth
 *.log
 *.md
+# GitHub Pages local preview
+.preview/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
 
 # Local environment and OS files
 .env
